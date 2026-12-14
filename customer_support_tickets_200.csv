@@ -1,0 +1,201 @@
+Ticket_ID,Category,Sentiment,Priority,Status,Customer_Message,Assigned_Team
+1001,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1002,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1003,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1004,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1005,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1006,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1007,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1008,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1009,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1010,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1011,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1012,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1013,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1014,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1015,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1016,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1017,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1018,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1019,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1020,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1021,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1022,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1023,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1024,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1025,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1026,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1027,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1028,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1029,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1030,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1031,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1032,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1033,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1034,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1035,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1036,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1037,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1038,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1039,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1040,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1041,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1042,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1043,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1044,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1045,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1046,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1047,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1048,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1049,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1050,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1051,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1052,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1053,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1054,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1055,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1056,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1057,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1058,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1059,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1060,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1061,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1062,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1063,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1064,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1065,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1066,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1067,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1068,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1069,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1070,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1071,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1072,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1073,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1074,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1075,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1076,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1077,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1078,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1079,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1080,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1081,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1082,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1083,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1084,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1085,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1086,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1087,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1088,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1089,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1090,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1091,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1092,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1093,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1094,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1095,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1096,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1097,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1098,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1099,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1100,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1101,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1102,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1103,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1104,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1105,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1106,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1107,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1108,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1109,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1110,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1111,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1112,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1113,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1114,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1115,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1116,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1117,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1118,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1119,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1120,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1121,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1122,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1123,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1124,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1125,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1126,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1127,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1128,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1129,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1130,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1131,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1132,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1133,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1134,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1135,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1136,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1137,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1138,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1139,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1140,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1141,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1142,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1143,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1144,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1145,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1146,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1147,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1148,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1149,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1150,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1151,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1152,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1153,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1154,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1155,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1156,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1157,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1158,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1159,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1160,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1161,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1162,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1163,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1164,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1165,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1166,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1167,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1168,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1169,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1170,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1171,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1172,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1173,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1174,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1175,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1176,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1177,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1178,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1179,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1180,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1181,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1182,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1183,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1184,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1185,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1186,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1187,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1188,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
+1189,Refund,Neutral,Medium,In Progress,Can you tell me when my refund will be processed?,Billing
+1190,Technical,Negative,High,Open,The website shows an error during checkout.,Technical
+1191,Account,Neutral,Low,Closed,How can I update my email address?,Account
+1192,Product,Negative,Medium,Open,The item I received is damaged.,Product
+1193,Payment,Negative,High,Open,I was charged twice for my order.,Billing
+1194,Delivery,Negative,High,In Progress,My package has not arrived yet.,Shipping
+1195,Refund,Negative,High,Open,Please refund my cancelled order.,Billing
+1196,Technical,Neutral,Medium,Open,The mobile app keeps crashing.,Technical
+1197,Account,Negative,Medium,In Progress,I cannot log in to my account.,Account
+1198,Product,Positive,Low,Closed,The product quality is excellent.,Product
+1199,Payment,Neutral,Medium,Closed,I need a copy of my payment receipt.,Billing
+1200,Delivery,Positive,Low,Closed,The delivery arrived earlier than expected.,Shipping
